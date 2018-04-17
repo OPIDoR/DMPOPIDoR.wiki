@@ -7,3 +7,4 @@
 | modify_templates | Administration : Modifier les modèles  |
 | modify_guidance | Administration : Modifier les recommandations  |
 | change_org_details| Administration : Modifier les détails de l'organisation  |
+| use_api| Droits d'utiliser l'API  |
