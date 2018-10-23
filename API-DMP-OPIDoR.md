@@ -1,0 +1,13 @@
+# Themes 
+(V2.1.0 disponible prochainement)
+## Extraire les réponses des plans à partir d'un thème 
+Il est désormais possible d'extraire les **réponses** des plans **auquel l'utilisateur a accès**, à partir de l'**identifiant d'un thème**. Par défaut, les plans concernés sont les **plans créés par l'utilisateur** de l'API ainsi que les **plans qu'on lui a partagé**. 
+
+Appel de l'API sur l'URL suivante : `/api/v0/themes/:theme_id/extract` 
+
+Liste des paramètres :  
+  - `theme_id `(obligatoire) : Identifiant du thème 
+  - `question_id`: Identifiant de la question 
+  - `template_id`: Idenfitiant du modèle 
+  - `start_date`: Date de début (toutes les réponses créées après la date de début) 
+  - `end_date`: Date de fin (toutes les réponses créées avant la date de fin) 
