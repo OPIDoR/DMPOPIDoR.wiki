@@ -1,6 +1,16 @@
-# Themes 
+# Documentation
+
+## Headers
+Les headers à fournir sont les suivants : 
+* "Authorization:Token token=<API_TOKEN>"
+* "Content-Type: application/json"
+
+API_TOKEN se trouve dans votre profil utilisateur. Il est généré une fois que les droits d'utiliser l'API ont été attribués par l'administrateur de la plateforme.
+
+
+## Themes 
 (V2.1.0 disponible prochainement)
-## Extraire les réponses des plans à partir d'un thème 
+### Extraire les réponses des plans à partir d'un thème 
 Il est désormais possible d'extraire les **réponses** des plans **auquel l'utilisateur a accès**, à partir de l'**identifiant d'un thème**. Par défaut, les plans concernés sont les **plans créés par l'utilisateur** de l'API ainsi que les **plans qu'on lui a partagé**. 
 
 Appel de l'API sur l'URL suivante : `/api/v0/themes/:theme_id/extract` 
