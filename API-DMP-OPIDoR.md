@@ -8,6 +8,6 @@ Appel de l'API sur l'URL suivante : `/api/v0/themes/:theme_id/extract`
 Liste des paramètres :  
   - `theme_id `(obligatoire) : Identifiant du thème 
   - `question_id`: Identifiant de la question 
-  - `template_id`: Idenfitiant du modèle 
+  - `template_id`: Identifiant du modèle 
   - `start_date`: Date de début (toutes les réponses créées après la date de début) 
   - `end_date`: Date de fin (toutes les réponses créées avant la date de fin) 
