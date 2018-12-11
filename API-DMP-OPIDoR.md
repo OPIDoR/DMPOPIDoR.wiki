@@ -11,7 +11,7 @@ API_TOKEN se trouve dans votre profil utilisateur. Il est généré une fois que
 ## Themes 
 (V2.1.0 disponible prochainement)
 ### Extraire les réponses des plans à partir d'un thème 
-Il est désormais possible d'extraire les **réponses** des plans **auquel l'utilisateur a accès**, à partir de l'**identifiant d'un thème**. Par défaut, les plans concernés sont les **plans créés par l'utilisateur** de l'API ainsi que les **plans qu'on lui a partagé**. 
+Il est désormais possible d'extraire les **réponses** des plans **auquel l'utilisateur a accès**, à partir de l'**identifiant d'un thème**. Par défaut, les plans concernés sont les **plans créés par l'utilisateur** de l'API ainsi que les **plans qu'on lui a partagés**. 
 
 Appel de l'API sur l'URL suivante avec la méthode `GET` : `/api/v0/themes/:theme_id/extract` 
 
