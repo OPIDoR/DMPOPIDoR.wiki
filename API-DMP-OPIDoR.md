@@ -13,10 +13,10 @@ API_TOKEN se trouve dans votre profil utilisateur. Il est généré une fois que
 ### Extraire les réponses des plans à partir d'un thème 
 Il est désormais possible d'extraire les **réponses** des plans **auquel l'utilisateur a accès**, à partir de l'**identifiant d'un thème**. Par défaut, les plans concernés sont les **plans créés par l'utilisateur** de l'API ainsi que les **plans qu'on lui a partagés**. 
 
-Appel de l'API sur l'URL suivante avec la méthode `GET` : `/api/v0/themes/:theme_id/extract` 
+Appel de l'API sur l'URL suivante avec la méthode `GET` : `/api/v0/themes/:theme_slug/extract` 
 
 Liste des paramètres :  
-  - `theme_id `(obligatoire) : Identifiant du thème 
+  - `theme_slug `(obligatoire) : "Slug" du thème ([Liste de thèmes](https://github.com/OPIDoR/DMPOPIDoR/wiki/Liste-des-themes-DMP-OPIDoR))
   - `question_id`: Identifiant de la question 
   - `template_id`: Identifiant du modèle 
   - `start_date`: Date de début (toutes les réponses créées après la date de début) 
