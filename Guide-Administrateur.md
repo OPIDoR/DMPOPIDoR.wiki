@@ -1,0 +1,1 @@
+Retrouvez la documentation Administrateur à l'[adresse suivante](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDOR_Admin.pdf)
