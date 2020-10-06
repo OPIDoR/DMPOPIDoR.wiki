@@ -1,6 +1,6 @@
 # Sommaire
+* Guide utilisateur (en construction)
 * [Lier son compte Institutionnel](https://github.com/OPIDoR/DMPOPIDoR/wiki/Lier-son-compte-institutionnel-%C3%A0-son-compte-DMP-OPIDoR)
-* [Liste des thèmes](https://github.com/OPIDoR/DMPOPIDoR/wiki/Liste-des-themes-DMP-OPIDoR)
 * [Gestion des Droits](https://github.com/OPIDoR/DMPOPIDoR/wiki/Gestion-des-Droits)
 * [API DMP OPIDoR](https://github.com/OPIDoR/DMPOPIDoR/wiki/API-DMP-OPIDoR)
 * **Guides Administrateur**
