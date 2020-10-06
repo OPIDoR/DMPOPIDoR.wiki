@@ -1,5 +1,9 @@
 # Sommaire
-* Guides Administrateur
+* [Lier son compte Institutionnel](https://github.com/OPIDoR/DMPOPIDoR/wiki/Lier-son-compte-institutionnel-%C3%A0-son-compte-DMP-OPIDoR)
+* [Liste des thèmes](https://github.com/OPIDoR/DMPOPIDoR/wiki/Liste-des-themes-DMP-OPIDoR)
+* [Gestion des Droits](https://github.com/OPIDoR/DMPOPIDoR/wiki/Gestion-des-Droits)
+* [API DMP OPIDoR](https://github.com/OPIDoR/DMPOPIDoR/wiki/API-DMP-OPIDoR)
+* **Guides Administrateur**
   * [Guide Administrateur](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDOR_Admin.pdf)
   * [Statut Reviewer](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDoR_Admin_Status_Reviewer.pdf)
   * [Structure](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDoR_Admin_Structure.pdf)
