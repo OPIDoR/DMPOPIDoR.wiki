@@ -7,4 +7,4 @@
   * [Structure](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDoR_Admin_Structure.pdf)
   * [Gestion des Droits](https://github.com/OPIDoR/DMPOPIDoR/wiki/Gestion-des-Droits)
 * [API DMP OPIDoR](https://github.com/OPIDoR/DMPOPIDoR/wiki/API-DMP-OPIDoR)
-* [API maDMP OPIDoR]https://github.com/OPIDoR/DMPOPIDoR/wiki/(En-chantier)-API-maDMP-OPIDoR
+* [API maDMP OPIDoR](https://github.com/OPIDoR/DMPOPIDoR/wiki/(En-chantier)-API-maDMP-OPIDoR)
