@@ -62,8 +62,8 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 ## Plans
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
-| Show | GET  | `/api/v0/madmp/plans/:plan_id` | Exporter un plan complet en JSON, au format maDMP OPIDoR. |
-| RDA Export| GET  | `/api/v0/madmp/plans/:plan_id/rda_export` | Exporter un plan complet en JSON, au format RDA Common Standards. |
+| [Show](#show-1)| GET  | `/api/v0/madmp/plans/:plan_id` | Exporter un plan complet en JSON, au format maDMP OPIDoR. |
+| [RDA Export](#rda-export) | GET  | `/api/v0/madmp/plans/:plan_id/rda_export` | Exporter un plan complet en JSON, au format RDA Common Standards. |
 
 ### Options 
 
@@ -147,7 +147,8 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 
 ```
 
-### RDA Export (en chantier)
+### RDA Export
+(en chantier)
 L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 
 ```json
@@ -244,6 +245,56 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 ## Fragments
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
-| Show | GET  | `/api/v0/madmp/fragments/:id` | Obtenir un fragment JSON complet ou partiel, à partir de son identifiant. |
-| Update | GET  | `/api/v0/madmp/fragments/:id` | Mettre à jour un fragment JSON, à partir de son identifiant. |
-| DMP Fragments| GET  | `/api/v0/madmp/dmp_fragments/:id` | Obtenir l'ensemble des fragments JSON du DMP, à partir d'un identifiant de fragment DMP. |
+| [Show](#show-2) | GET  | `/api/v0/madmp/fragments/:id` | Obtenir un fragment JSON complet ou partiel, à partir de son identifiant. |
+| [Update](#Update) | PATCH/PUT  | `/api/v0/madmp/fragments/:id` | Mettre à jour un fragment JSON, à partir de son identifiant. |
+| [DMP Fragments](#dmp-fragments)| GET  | `/api/v0/madmp/dmp_fragments/:id` | Obtenir l'ensemble des fragments JSON du DMP, à partir d'un identifiant de fragment DMP. |
+
+### Show 
+La réponse contient trois propriétés : `data` qui contient les données JSON du fragment et `dmp_id` qui contient l'identifiant du fragment JSON racine et `schema` qui contient le schema associé au fragment demandé.
+
+#### Options
+* mode=fat - Permet de préciser si on souhaite une extraction complète du fragment, c'est à dire une reconstitution du fragment avec tous ses sous-fragment
+
+Ex: `/api/v0/madmp/fragments/:id?mode=fat`
+
+* property - Permet de n'extraire que la propriété donnée du fragment demandé.
+
+Ex: `/api/v0/madmp/fragments/:id?property=role`
+
+L'API répond avec le status HTTP 200 et la réponse JSON suivante par défaut:
+```json
+{
+    "data": {
+        "person": {
+            "dbid": 18478
+        },
+        "role": "Project coordinator"
+    },
+    "dmp_id": 18477,
+    "schema": {(...)}
+}
+```
+Mode complet (`fat`), ce mode contient les identifiants des sous-fragments JSON et du schéma qui leur est associé : 
+```json
+{
+    "data": {
+        "id": 18480,
+        "schema_id": 57,
+        "person": {
+            "id": 18478,
+            "schema_id": 44,
+            "lastName": "Administrator",
+            "firstName": "DMP",
+            "mbox": "info-opidor@inist.fr"
+        },
+        "role": "Project coordinator"
+    },
+    "dmp_id": 18477,
+    "schema": {(...)}
+}
+```
+
+### Update
+
+
+### DMP Fragments
