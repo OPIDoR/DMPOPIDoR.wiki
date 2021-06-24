@@ -146,4 +146,94 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 
 ```
 
-### RDA Export
+### RDA Export (en chantier)
+L'API répond avec le status HTTP 200 et la réponse JSON suivante :
+
+```json
+
+{
+    "created": "2021-06-23",
+    "description": "",
+    "dmp_id": {
+        "identifier": "",
+        "type": ""
+    },
+    "ethical_issues_exist": "",
+    "ethical_issues_description": "",
+    "ethical_issues_report": "",
+    "language": "eng",
+    "modified": "2021-06-23",
+    "title": "\"DMP's Plan\" project DMP",
+    "contact": {
+        "contact_id": {
+            "identifier": "",
+            "type": ""
+        },
+        "mbox": "info-opidor@inist.fr",
+        "name": "DMP Administrator"
+    },
+    "contributor": [
+        {
+            "lastName": "Administrator",
+            "firstName": "DMP",
+            "mbox": "info-opidor@inist.fr",
+            "role": [
+                "DMP manager",
+                "Project coordinator",
+                "Data contact"
+            ]
+        }
+    ],
+    "cost": [],
+    "project": {
+        "description": "",
+        "end": "",
+        "funding": [],
+        "start": "",
+        "title": "DMP's Plan"
+    },
+    "dataset": [
+        {
+            "data_quality_assurance": "",
+            "dataset_id": {
+                "identifier": "1807",
+                "type": "internal identifier"
+            },
+            "description": "",
+            "issued": "",
+            "keyword": "",
+            "language": "",
+            "personal_data": "",
+            "preservation_statement": "",
+            "title": "Premier",
+            "type": "",
+            "sensitive_data": "",
+            "host": {
+                "description": "",
+                "availability": "",
+                "certified_with": "",
+                "geo_location": "",
+                "pid_system": "",
+                "support_versioning": "",
+                "title": "",
+                "url": "",
+                "license_ref": "",
+                "start_date": ""
+            },
+            "distribution": [],
+            "metadata": [],
+            "security_and_privacy": {
+                "description": "",
+                "title": "Security measures"
+            },
+            "technical_resource": [
+                {
+                    "description": "Le Centre de Calcul de l’IN2P3 (CC-IN2P3) offre un ensemble de services aux chercheurs de l'IN2P3 (Institut National de Physique Nucléaire et de Physique des Particules) du CNRS. La plateforme de calcul du CC-IN2P3 permet aux scientifiques de traiter les grandes masses de données issues de grands instruments scientifiques (accélérateurs de particules, télescopes ou satellites), de réaliser des modélisations et des simulations pour valider des théories, de valoriser et d’archiver les données de recherche. Les ressources de calcul distribué peuvent être utilisées localement (création d’un compte utilisateur) ou via une grille de calcul (inscription dans une organisation virtuelle VO. Le CC-IN2P3 met à disposition un système de stockage de masse reposant sur l’utilisation conjointe de disques durs et de bandes magnétiques. Le CC-IN2P3 fournit des ressources informatiques principalement pour la physique nucléaire, la physique des particules, l’astrophysique et les astroparticules et de façon limitée aux sciences humaines (Huma-Num) et sciences de la vie. Le CC-IN2P3 a développé une expertise technique dans les domaines du stockage massif de données, du calcul à haut débit (HTC), les grilles de calcul ou le cloud computing. Il est impliqué dans des projets régionaux, nationaux, européens et transdisciplinaires. Le Centre de Calcul de l’IN2P3 a élaboré un modèle de plan de gestion de données CC-IN2P3 DMP template en anglais à l’aide de l’outil DMP OPIDoR. Le Centre de Calcul de l’IN2P3 fait partie des principaux centres internationaux déployés dans le cadre du projet Worldwide LHC Computing Grid (W-LCG) et dédié à la simulation, au traitement et à l’analyse des données des quatre expériences LHC (Large Hadron Collider) au CERN. Les données produites et/ou gérées par l’infrastructure CC-IN2P3 sont soumises à un embargo de 48 mois.",
+                    "name": "CC-IN2P3"
+                }
+            ]
+        },
+        {(...)}
+    ]
+}
+```
