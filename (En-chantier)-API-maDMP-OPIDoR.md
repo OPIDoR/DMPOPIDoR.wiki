@@ -2,7 +2,7 @@
 
 ##### Table of Contents  
 [Headers](#Headers)  
-[Extraire un Schema](#Extraire un Schema)  
+[Extraire un Schema](#extraire-un-schema)  
 
 ## Headers
 Les headers à fournir sont les suivants : 
