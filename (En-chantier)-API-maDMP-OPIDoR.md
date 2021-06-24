@@ -3,7 +3,8 @@
 ##### Table of Contents  
 [Headers](#Headers)  
 [Schemas](#Schemas)  
-[Plans](#plans)
+[Plans](#Plans)  
+[Fragments](#fragments)  
 
 
 ## Headers
@@ -18,7 +19,7 @@ Exemple avec curl:
 `curl --header "Content-Type: application/json" --header "Authorization: Token token=<API_token>" https://madmp-preprod.inist.fr/api/v0/madmp/fragments/1234`
 
 ## Schemas
-| Commade | Méthode | Route| Description|
+| Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
 | Show | GET  | `/api/v0/madmp/schemas/:id` | Obtenir un des schémas utilisé pour générer les formulaires maDMP, à partir de son identifiant. |
 
@@ -59,7 +60,7 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 ```
 
 ## Plans
-| Commade | Méthode | Route| Description|
+| Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
 | Show | GET  | `/api/v0/madmp/plans/:plan_id` | Exporter un plan complet en JSON, au format maDMP OPIDoR. |
 | RDA Export| GET  | `/api/v0/madmp/plans/:plan_id/rda_export` | Exporter un plan complet en JSON, au format RDA Common Standards. |
@@ -237,3 +238,12 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
     ]
 }
 ```
+
+
+
+## Fragments
+| Commande | Méthode | Route| Description|
+| ------------- | ------------- | ------------- | ------------- |
+| Show | GET  | `/api/v0/madmp/fragments/:id` | Obtenir un fragment JSON complet ou partiel, à partir de son identifiant. |
+| Update | GET  | `/api/v0/madmp/fragments/:id` | Mettre à jour un fragment JSON, à partir de son identifiant. |
+| DMP Fragments| GET  | `/api/v0/madmp/dmp_fragments/:id` | Obtenir l'ensemble des fragments JSON du DMP, à partir d'un identifiant de fragment DMP. |
