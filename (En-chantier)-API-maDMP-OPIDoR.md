@@ -327,7 +327,7 @@ Exemple, pour changer le statut d'un financement de mon projet, et créer un nou
         "title": "Mon titre modifié",
         "funding": [
             {
-                "id": 9876
+                "id": 9876,
                 "fundingStatus": "Rejected"
             }
             {
