@@ -1,5 +1,9 @@
 # Documentation
 
+##### Table of Contents  
+[Headers](#Headers)  
+[Extraire un Schema](#Extraire un Schema)  
+
 ## Headers
 Les headers à fournir sont les suivants : 
 * "Authorization:Token token=<API_TOKEN>"
@@ -11,7 +15,7 @@ Exemple avec curl:
 
 `curl --header "Content-Type: application/json" --header "Authorization: Token token=<API_token>" https://madmp-preprod.inist.fr/api/v0/madmp/fragments/1234`
 
-## Schemas
+## Extraire un Schema
 Permet d'obtenir un des schémas utilisé pour générer les formulaires maDMP, à partir de son identifiant.
 ### GET /api/v0/madmp/schemas/:id
 L'API répond avec le status HTTP 200 et la réponse JSON suivante :
@@ -48,3 +52,6 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
     "to_string": []
 }
 ```
+
+## Plans
+Permet d'obtenir un des schémas utilisé pour générer les formulaires maDMP, à partir de son identifiant.
