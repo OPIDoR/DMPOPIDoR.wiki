@@ -295,6 +295,117 @@ Mode complet (`fat`), ce mode contient les identifiants des sous-fragments JSON 
 ```
 
 ### Update
+Cette méthode permet de mettre à jour un fragment et ses sous-fragments associés. Les sous-fragments doivent contenir l'identifiant pour permettre leur mise à jour. Il n'est actuellement pas nécessaire d'envoyer l'ensemble des propriétés obligatoires, il est possible de n'envoyer que les propriétés à mettre à jour. Cependant les propriétés non présentent dans le schéma associé à un fragment JSON seront pas enregistrées.
 
+Exemple, pour changer le titre du DMP et modifier la personne ayant le rôle de "Principal Investigator" dans le projet : 
+```json
+{
+    "data": {
+        "id": 18359,
+        "title": "Mon titre modifié",
+        "principalInvestigator": {
+            "id": 18358,
+            "schema_id": 57,
+            "person": {
+                "id": 18401,
+                "lastName": "Dupont",
+                "firstName": "Martin",
+                "mbox": "modified-email@exemple.fr",
+            },
+            "role": "Coordinateur du projet"
+        }
+    }
+}
+```
+
+Dans le cas où une des propriétés de mon fragment est une liste de sous-fragments (ex: financements de mon projet ou partenaires) il est possible de créer de nouveaux sous fragments en ne précisant pas d'identifiant.
+Exemple, pour changer le statut d'un financement de mon projet, et créer un nouveau financement : 
+```json
+{
+    "data": {
+        "id": 18359,
+        "title": "Mon titre modifié",
+        "funding": [
+            {
+                "id": 9876
+                "fundingStatus": "Rejected"
+            }
+            {
+                "grantId": "ANR-00-XXXX-XXXX",
+            }
+        ]
+    }
+}
+```
 
 ### DMP Fragments
+
+La réponse contient trois propriétés : `data` qui contient l'ensemble de fragments du DMP et `dmp_id` qui contient l'identifiant du fragment JSON racine et `schema` qui contient le schema associé au fragment demandé.
+Chaque élément de la liste des fragments contient les propriétés `data`, `dmp_id` et `schema`
+
+```json
+{
+    "dmp_id": 18477,
+    "data": [
+        {
+            "id": 18489,
+            "data": {
+                "person": {
+                    "dbid": 18478
+                },
+                "role": "Data contact"
+            },
+            "schema": {
+                "$schema": "http://json-schema.org/draft-07/schema#",
+                "$id": "../Documentation/Implementation/data_model/Json/",
+                "title": "ResearchOutputContact",
+                "description": "ResearchOutputContact template",
+                "type": "object",
+                "class": "ResearchOutputContact",
+                "properties": {
+                    "person": {
+                        "type": "object",
+                        "class": "Person",
+                        "properties": {
+                            "dbid": {
+                                "type": "number"
+                            }
+                        },
+                        "schema_id": 44,
+                        "required": [
+                            "dbid"
+                        ],
+                        "description": "Personnes impliquées dans la production et gestion des données",
+                        "inputType": "pickOrCreate",
+                        "label@fr_FR": "Sélectionner une valeur dans la liste ou créer une nouvelle valeur en cliquant sur +",
+                        "label@en_GB": "Select a value from the drop-down list or create a new value by clicking on +"
+                    },
+                    "role": {
+                        "type": "string",
+                        "description": "Rôle d'une personne dans la gestion et production des données",
+                        "label@fr_FR": "Rôle",
+                        "label@en_GB": "Role",
+                        "const@fr_FR": " Personne contact pour les données",
+                        "const@en_GB": "Data contact",
+                        "hidden": true
+                    }
+                },
+                "required": [
+                    "person",
+                    "role"
+                ],
+                "to_string": [
+                    "$.person.firstName",
+                    " ",
+                    "$.person.lastName ",
+                    " (",
+                    "$.role",
+                    ")"
+                ]
+            }
+        },
+        {(...)}
+    ],
+    "schema": {(...)}
+}
+```
