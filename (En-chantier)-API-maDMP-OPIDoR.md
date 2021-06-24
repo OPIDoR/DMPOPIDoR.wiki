@@ -3,6 +3,8 @@
 ##### Table of Contents  
 [Headers](#Headers)  
 [Extraire un Schema](#extraire-un-schema)  
+[Exporter un plan](#exporter-un-plan)
+
 
 ## Headers
 Les headers à fournir sont les suivants : 
@@ -53,5 +55,5 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 }
 ```
 
-## Plans
+## Exporter un plan
 Permet d'obtenir un des schémas utilisé pour générer les formulaires maDMP, à partir de son identifiant.
