@@ -251,10 +251,10 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 | [DMP Fragments](#dmp-fragments)| GET  | `/api/v0/madmp/dmp_fragments/:id` | Obtenir l'ensemble des fragments JSON du DMP, à partir d'un identifiant de fragment DMP. |
 
 ### Show 
-La réponse contient trois propriétés : `data` qui contient les données JSON du fragment et `dmp_id` qui contient l'identifiant du fragment JSON racine et `schema` qui contient le schema associé au fragment demandé.
+La réponse contient trois propriétés : `data` qui contient les données JSON du fragment et `dmp_id` qui contient l'identifiant du fragment JSON racine et `schema` qui contient le schéma associé au fragment demandé.
 
 #### Options
-* mode=fat - Permet de préciser si on souhaite une extraction complète du fragment, c'est à dire une reconstitution du fragment avec tous ses sous-fragment
+* mode=fat - Permet de préciser si on souhaite une extraction complète du fragment, c'est à dire une reconstitution du fragment avec tous ses sous-fragments
 
 Ex: `/api/v0/madmp/fragments/:id?mode=fat`
 
