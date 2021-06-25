@@ -3,7 +3,7 @@
 
 ##### Table of Contents  
 [Headers](#Headers)  
-[Schemas](#Schemas)  
+[Templates](#Templates)  
 [Plans](#Plans)  
 [Fragments](#fragments)  
 
@@ -19,10 +19,10 @@ Exemple avec curl:
 
 `curl --header "Content-Type: application/json" --header "Authorization: Token token=<API_token>" https://madmp-preprod.inist.fr/api/v0/madmp/fragments/1234`
 
-## Schemas
+## Templates
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
-| Show | GET  | `/api/v0/madmp/schemas/:id` | Obtenir un des schémas utilisé pour générer les formulaires maDMP, à partir de son identifiant. |
+| Show | GET  | `/api/v0/madmp/schemas/:id` | Obtenir un des templates utilisé pour générer les formulaires maDMP, à partir de son identifiant. |
 
 ### Show 
 L'API répond avec le status HTTP 200 et la réponse JSON suivante :
