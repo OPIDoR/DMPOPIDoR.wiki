@@ -247,7 +247,6 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
 | [Show](#show-2) | GET  | `/api/v0/madmp/fragments/:id` | Obtenir un fragment JSON complet ou partiel, à partir de son identifiant. |
-| [Update](#Update) | PATCH/PUT  | `/api/v0/madmp/fragments/:id` | Mettre à jour un fragment JSON, à partir de son identifiant. |
 | [DMP Fragments](#dmp-fragments)| GET  | `/api/v0/madmp/dmp_fragments/:id` | Obtenir l'ensemble des fragments JSON du DMP, à partir d'un identifiant de fragment DMP. |
 
 ### Show 
@@ -295,49 +294,6 @@ Mode complet (`fat`), ce mode contient les identifiants des sous-fragments JSON 
 }
 ```
 
-### Update
-Cette méthode permet de mettre à jour un fragment et ses sous-fragments associés. Les sous-fragments doivent contenir l'identifiant pour permettre leur mise à jour. Il n'est actuellement pas nécessaire d'envoyer l'ensemble des propriétés obligatoires, il est possible de n'envoyer que les propriétés à mettre à jour. Cependant les propriétés non présentent dans le schéma associé à un fragment JSON seront pas enregistrées.
-
-Exemple, pour changer le titre du DMP et modifier la personne ayant le rôle de "Principal Investigator" dans le projet : 
-```json
-{
-    "data": {
-        "id": 18359,
-        "title": "Mon titre modifié",
-        "principalInvestigator": {
-            "id": 18358,
-            "schema_id": 57,
-            "person": {
-                "id": 18401,
-                "lastName": "Dupont",
-                "firstName": "Martin",
-                "mbox": "modified-email@exemple.fr",
-            },
-            "role": "Coordinateur du projet"
-        }
-    }
-}
-```
-
-Dans le cas où une des propriétés de mon fragment est une liste de sous-fragments (ex: financements de mon projet ou partenaires) il est possible de créer de nouveaux sous fragments en ne précisant pas d'identifiant.
-Exemple, pour changer le statut d'un financement de mon projet, et créer un nouveau financement : 
-```json
-{
-    "data": {
-        "id": 18359,
-        "title": "Mon titre modifié",
-        "funding": [
-            {
-                "id": 9876,
-                "fundingStatus": "Rejected"
-            }
-            {
-                "grantId": "ANR-00-XXXX-XXXX",
-            }
-        ]
-    }
-}
-```
 
 ### DMP Fragments
 
