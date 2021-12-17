@@ -17,6 +17,7 @@ l'API maDMP OPIDoR utilise le nouveau système d'authentification JSON Web Token
 ## Templates JSON
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
+| List | GET  | `/api/v1/madmp/schemas` |  Obtenir tous les templates existants |
 | Show | GET  | `/api/v1/madmp/schemas/:id` | Obtenir un des templates utilisé pour générer les formulaires maDMP, à partir de son identifiant. |
 
 ### Show 
