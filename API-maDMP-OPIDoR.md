@@ -17,7 +17,7 @@ l'API maDMP OPIDoR utilise le nouveau système d'authentification JSON Web Token
 ## Templates JSON
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
-| Show | GET  | `/api/v0/madmp/schemas/:id` | Obtenir un des templates utilisé pour générer les formulaires maDMP, à partir de son identifiant. |
+| Show | GET  | `/api/v1/madmp/schemas/:id` | Obtenir un des templates utilisé pour générer les formulaires maDMP, à partir de son identifiant. |
 
 ### Show 
 L'API répond avec le status HTTP 200 et la réponse JSON suivante :
@@ -58,14 +58,14 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 ## Plans
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
-| [Show](#show-1)| GET  | `/api/v0/madmp/plans/:plan_id` | Exporter un plan complet en JSON, au format maDMP OPIDoR. |
-| [RDA Export](#rda-export) | GET  | `/api/v0/madmp/plans/:plan_id/rda_export` | Exporter un plan complet en JSON, au format RDA Common Standards. |
+| [Show](#show-1)| GET  | `/api/v1/madmp/plans/:plan_id` | Exporter un plan complet en JSON, au format maDMP OPIDoR. |
+| [RDA Export](#rda-export) | GET  | `/api/v1/madmp/plans/:plan_id/rda_export` | Exporter un plan complet en JSON, au format RDA Common Standards. |
 
 ### Options 
 
 * research_output_id - Permet de ne sélectionner qu'un produit de recherche lors de l'export du plan. `research_output_id` est l'identifiant du fragment JSON associé au produit de recherche
 
-Ex: `/api/v0/madmp/plans/1234?research_output_id=5678`
+Ex: `/api/v1/madmp/plans/1234?research_output_id=5678`
 
 ### Show
 La réponse contient deux propriétés : `data` qui contient l'export JSON complet et `dmp_id` qui contient l'identifiant du fragment JSON racine.
@@ -241,8 +241,8 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 ## Fragments
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
-| [Show](#show-2) | GET  | `/api/v0/madmp/fragments/:id` | Obtenir un fragment JSON complet ou partiel, à partir de son identifiant. |
-| [DMP Fragments](#dmp-fragments)| GET  | `/api/v0/madmp/dmp_fragments/:id` | Obtenir l'ensemble des fragments JSON du DMP, à partir d'un identifiant de fragment DMP. |
+| [Show](#show-2) | GET  | `/api/v1/madmp/fragments/:id` | Obtenir un fragment JSON complet ou partiel, à partir de son identifiant. |
+| [DMP Fragments](#dmp-fragments)| GET  | `/api/v1/madmp/dmp_fragments/:id` | Obtenir l'ensemble des fragments JSON du DMP, à partir d'un identifiant de fragment DMP. |
 
 ### Show 
 La réponse contient trois propriétés : `data` qui contient les données JSON du fragment et `dmp_id` qui contient l'identifiant du fragment JSON racine et `schema` qui contient le schéma associé au fragment demandé.
@@ -250,11 +250,11 @@ La réponse contient trois propriétés : `data` qui contient les données JSON 
 #### Options
 * mode=fat - Permet de préciser si on souhaite une extraction complète du fragment, c'est à dire une reconstitution du fragment avec tous ses sous-fragments
 
-Ex: `/api/v0/madmp/fragments/:id?mode=fat`
+Ex: `/api/v1/madmp/fragments/:id?mode=fat`
 
 * property - Permet de n'extraire que la propriété donnée du fragment demandé.
 
-Ex: `/api/v0/madmp/fragments/:id?property=role`
+Ex: `/api/v1/madmp/fragments/:id?property=role`
 
 L'API répond avec le status HTTP 200 et la réponse JSON suivante par défaut:
 ```json
