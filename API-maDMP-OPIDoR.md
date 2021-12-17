@@ -363,6 +363,8 @@ Chaque élément de la liste des fragments contient les propriétés `data`, `dm
 ```
 
 ## Référentiels
+(A venir)
+
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
 | List | GET  | `/api/v1/madmp/registries` |  Obtenir tous les référentiels existants |
