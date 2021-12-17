@@ -2,22 +2,16 @@
 # Documentation
 
 ##### Table of Contents  
-[Headers](#Headers)  
+[Authentification](#Authentification)  
 [Templates](#Templates)  
 [Plans](#Plans)  
 [Fragments](#fragments)  
 
 
-## Headers
-Les headers à fournir sont les suivants : 
-* "Authorization:Token token=<API_TOKEN>"
-* "Content-Type: application/json"
+## Authentification
+l'API maDMP OPIDoR utilise le nouveau système d'authentification JSON Web Token, mis en place par DMPRoadmap.
+[Cliquez ici pour plus d'informations sur l'authentification API V1](https://github.com/DMPRoadmap/roadmap/wiki/API-Documentation-V1#authentication)
 
-API_TOKEN se trouve dans votre profil utilisateur. Il est généré une fois que les droits d'utiliser l'API ont été attribués par l'administrateur de la plateforme.
-
-Exemple avec curl:
-
-`curl --header "Content-Type: application/json" --header "Authorization: Token token=<API_token>" https://madmp-preprod.inist.fr/api/v0/madmp/fragments/1234`
 
 ## Templates
 | Commande | Méthode | Route| Description|
