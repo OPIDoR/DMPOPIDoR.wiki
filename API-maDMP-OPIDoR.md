@@ -1,4 +1,3 @@
-(En chantier) 
 # Documentation
 
 ##### Table of Contents  
@@ -6,6 +5,7 @@
 [Templates JSON](#Templates-JSON)  
 [Plans](#Plans)  
 [Fragments](#fragments)  
+[Référentiels](#referentiels)
 
 
 ## Authentification
@@ -361,3 +361,5 @@ Chaque élément de la liste des fragments contient les propriétés `data`, `dm
     "schema": {(...)}
 }
 ```
+
+## Référentiels
