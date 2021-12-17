@@ -3,17 +3,18 @@
 
 ##### Table of Contents  
 [Authentification](#Authentification)  
-[Templates](#Templates)  
+[Templates JSON](#Templates-JSON)  
 [Plans](#Plans)  
 [Fragments](#fragments)  
 
 
 ## Authentification
 l'API maDMP OPIDoR utilise le nouveau système d'authentification JSON Web Token, mis en place par DMPRoadmap.
+
 [Cliquez ici pour plus d'informations sur l'authentification API V1](https://github.com/DMPRoadmap/roadmap/wiki/API-Documentation-V1#authentication)
 
 
-## Templates
+## Templates JSON
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
 | Show | GET  | `/api/v0/madmp/schemas/:id` | Obtenir un des templates utilisé pour générer les formulaires maDMP, à partir de son identifiant. |
