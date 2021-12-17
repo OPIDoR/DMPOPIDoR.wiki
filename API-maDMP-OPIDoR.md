@@ -5,7 +5,7 @@
 [Templates JSON](#Templates-JSON)  
 [Plans](#Plans)  
 [Fragments](#fragments)  
-[Référentiels](#referentiels)
+[Référentiels](#référentiels)
 
 
 ## Authentification
@@ -363,3 +363,7 @@ Chaque élément de la liste des fragments contient les propriétés `data`, `dm
 ```
 
 ## Référentiels
+| Commande | Méthode | Route| Description|
+| ------------- | ------------- | ------------- | ------------- |
+| List | GET  | `/api/v1/madmp/registries` |  Obtenir tous les référentiels existants |
+| Show | GET  | `/api/v1/madmp/registries/:name` | Obtenir un des référentiels à partir de son nom, avec l'ensemble de ses valeurs |
