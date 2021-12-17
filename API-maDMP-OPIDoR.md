@@ -5,7 +5,7 @@
 [Templates JSON](#Templates-JSON)  
 [Plans](#Plans)  
 [Fragments](#fragments)  
-[Référentiels (A venir) ](#référentiels)
+[Référentiels](#référentiels)  (A venir)
 
 
 ## Authentification
