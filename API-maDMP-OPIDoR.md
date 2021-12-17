@@ -69,83 +69,82 @@ L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 Ex: `/api/v1/madmp/plans/1234?research_output_id=5678`
 
 ### Show
-La réponse contient deux propriétés : `data` qui contient l'export JSON complet et `dmp_id` qui contient l'identifiant du fragment JSON racine.
+La réponse contient l'export JSON complet et `dmp_id` qui contient l'identifiant du fragment JSON racine.
 L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 
 ```json
 {
-    "data": {
-        "plan_id": 1658,
-        "project": {
-            "title": "DMP's Plan",
-            "principalInvestigator": {
-                "person": {
-                    "lastName": "Administrator",
-                    "firstName": "DMP",
-                    "mbox": "info-opidor@inist.fr"
-                },
-                "role": "Project coordinator"
+    "plan_id": 1658,
+    "project": {
+        "title": "DMP's Plan",
+        "principalInvestigator": {
+            "person": {
+                "lastName": "Administrator",
+                "firstName": "DMP",
+                "mbox": "info-opidor@inist.fr"
             },
-            "experimentalPlan": {}
+            "role": "Project coordinator"
         },
-        "researchOutput": [
-            {
-                "research_output_id": 1807,
-                "researchOutputDescription": {
-                    "title": "Premier",
-                    "contact": {
-                        "person": {
-                            "lastName": "Administrator",
-                            "firstName": "DMP",
-                            "mbox": "info-opidor@inist.fr"
-                        },
-                        "role": "Data contact"
-                    }
-                },
-                "dataStorage": {
-                    "facility": {
-                        "title": "CC-IN2P3",
-                        "description": "Le Centre de Calcul de l’IN2P3 (CC-IN2P3) offre un ensemble de services aux chercheurs de l'IN2P3 (Institut National de Physique Nucléaire et de Physique des Particules) du CNRS. La plateforme de calcul du CC-IN2P3 permet aux scientifiques de traiter les grandes masses de données issues de grands instruments scientifiques (accélérateurs de particules, télescopes ou satellites), de réaliser des modélisations et des simulations pour valider des théories, de valoriser et d’archiver les données de recherche. Les ressources de calcul distribué peuvent être utilisées localement (création d’un compte utilisateur) ou via une grille de calcul (inscription dans une organisation virtuelle VO. Le CC-IN2P3 met à disposition un système de stockage de masse reposant sur l’utilisation conjointe de disques durs et de bandes magnétiques. Le CC-IN2P3 fournit des ressources informatiques principalement pour la physique nucléaire, la physique des particules, l’astrophysique et les astroparticules et de façon limitée aux sciences humaines (Huma-Num) et sciences de la vie. Le CC-IN2P3 a développé une expertise technique dans les domaines du stockage massif de données, du calcul à haut débit (HTC), les grilles de calcul ou le cloud computing. Il est impliqué dans des projets régionaux, nationaux, européens et transdisciplinaires. Le Centre de Calcul de l’IN2P3 a élaboré un modèle de plan de gestion de données CC-IN2P3 DMP template en anglais à l’aide de l’outil DMP OPIDoR. Le Centre de Calcul de l’IN2P3 fait partie des principaux centres internationaux déployés dans le cadre du projet Worldwide LHC Computing Grid (W-LCG) et dédié à la simulation, au traitement et à l’analyse des données des quatre expériences LHC (Large Hadron Collider) au CERN. Les données produites et/ou gérées par l’infrastructure CC-IN2P3 sont soumises à un embargo de 48 mois.",
-                        "technicalResourceId": "https://cc.in2p3.fr/",
-                        "idType": "URL",
-                        "serviceContact": "contact@cc.in2p3.fr"
+        "experimentalPlan": {}
+    },
+    "researchOutput": [
+        {
+            "research_output_id": 1807,
+            "researchOutputDescription": {
+                "title": "Premier",
+                "contact": {
+                    "person": {
+                        "lastName": "Administrator",
+                        "firstName": "DMP",
+                        "mbox": "info-opidor@inist.fr"
                     },
-                    "backupPolicy": {
-                        "description": null,
-                        "backupFrequency": null,
-                        "backupType": null
-                    },
-                    "description": null,
-                    "estimatedVolume": 0,
-                    "volumeUnit": null,
-                    "securityMeasures": null
+                    "role": "Data contact"
                 }
             },
-            {(...)}
-        ],
-        "meta": {
-            "title": "\"DMP's Plan\" project DMP",
-            "creationDate": "2021-06-23",
-            "lastModifiedDate": "2021-06-23",
-            "dmpLanguage": "eng",
-            "contact": {
-                "person": {
-                    "lastName": "Administrator",
-                    "firstName": "DMP",
-                    "mbox": "info-opidor@inist.fr"
+            "dataStorage": {
+                "facility": {
+                    "title": "CC-IN2P3",
+                    "description": "Le Centre de Calcul de l’IN2P3 (CC-IN2P3) offre un ensemble de services aux chercheurs de l'IN2P3 (Institut National de Physique Nucléaire et de Physique des Particules) du CNRS. La plateforme de calcul du CC-IN2P3 permet aux scientifiques de traiter les grandes masses de données issues de grands instruments scientifiques (accélérateurs de particules, télescopes ou satellites), de réaliser des modélisations et des simulations pour valider des théories, de valoriser et d’archiver les données de recherche. Les ressources de calcul distribué peuvent être utilisées localement (création d’un compte utilisateur) ou via une grille de calcul (inscription dans une organisation virtuelle VO. Le CC-IN2P3 met à disposition un système de stockage de masse reposant sur l’utilisation conjointe de disques durs et de bandes magnétiques. Le CC-IN2P3 fournit des ressources informatiques principalement pour la physique nucléaire, la physique des particules, l’astrophysique et les astroparticules et de façon limitée aux sciences humaines (Huma-Num) et sciences de la vie. Le CC-IN2P3 a développé une expertise technique dans les domaines du stockage massif de données, du calcul à haut débit (HTC), les grilles de calcul ou le cloud computing. Il est impliqué dans des projets régionaux, nationaux, européens et transdisciplinaires. Le Centre de Calcul de l’IN2P3 a élaboré un modèle de plan de gestion de données CC-IN2P3 DMP template en anglais à l’aide de l’outil DMP OPIDoR. Le Centre de Calcul de l’IN2P3 fait partie des principaux centres internationaux déployés dans le cadre du projet Worldwide LHC Computing Grid (W-LCG) et dédié à la simulation, au traitement et à l’analyse des données des quatre expériences LHC (Large Hadron Collider) au CERN. Les données produites et/ou gérées par l’infrastructure CC-IN2P3 sont soumises à un embargo de 48 mois.",
+                    "technicalResourceId": "https://cc.in2p3.fr/",
+                    "idType": "URL",
+                    "serviceContact": "contact@cc.in2p3.fr"
                 },
-                "role": "DMP manager"
-            },
-            "license": {}
+                "backupPolicy": {
+                    "description": null,
+                    "backupFrequency": null,
+                    "backupType": null
+                },
+                "description": null,
+                "estimatedVolume": 0,
+                "volumeUnit": null,
+                "securityMeasures": null
+            }
+        },
+        {(...)
         }
-    },
+    ],
+    "meta": {
+        "title": "\"DMP's Plan\" project DMP",
+        "creationDate": "2021-06-23",
+        "lastModifiedDate": "2021-06-23",
+        "dmpLanguage": "eng",
+        "contact": {
+            "person": {
+                "lastName": "Administrator",
+                "firstName": "DMP",
+                "mbox": "info-opidor@inist.fr"
+            },
+            "role": "DMP manager"
+        },
+        "license": {}
+    }
     "dmp_id": 18477
 }
 
 ```
 
 ### RDA Export
-(en chantier)
+La réponse contient l'export JSON du DMP au format RDA DMP COMMONS STANDARDS.
 L'API répond avec le status HTTP 200 et la réponse JSON suivante :
 
 ```json
