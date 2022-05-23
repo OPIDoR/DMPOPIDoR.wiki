@@ -1,8 +1,8 @@
 # Sommaire
 * [Lier son compte Institutionnel](https://github.com/OPIDoR/DMPOPIDoR/wiki/Lier-son-compte-institutionnel-%C3%A0-son-compte-DMP-OPIDoR)
-* Guide utilisateur (en construction)
 * **Guides Utilisateur**
   * [Guide Utilisateur DMP OPIDoR V3](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDoRV3_Guide_Utilisateur.pdf)
+  * [Guide Contributeurs](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDOR_Guide_Contributeurs.pdf)
   * [API maDMP OPIDoR](https://github.com/OPIDoR/DMPOPIDoR/wiki/API-maDMP-OPIDoR)
 * **Guides Administrateur**
   * [Guide Administrateur](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDOR_Admin.pdf)
