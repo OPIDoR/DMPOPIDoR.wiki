@@ -3,7 +3,6 @@
 * **Guides Utilisateur**
   * [Guide Utilisateur DMP OPIDoR V3](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDoRV3_Guide_Utilisateur.pdf)
   * [Guide Contributeurs](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDOR_Guide_Contributeurs.pdf)
-  * [API maDMP OPIDoR](https://github.com/OPIDoR/DMPOPIDoR/wiki/API-maDMP-OPIDoR)
 * **Guides Administrateur**
   * [Guide Administrateur](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDOR_Admin.pdf)
   * [Statut Reviewer](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDoR_Admin_Status_Reviewer.pdf)
