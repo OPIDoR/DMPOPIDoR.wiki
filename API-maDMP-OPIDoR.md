@@ -5,7 +5,7 @@
 [Templates JSON](#Templates-JSON)  
 [Plans](#Plans)  
 [Fragments](#fragments)  
-[Référentiels](#référentiels)  (A venir)
+[Référentiels](#référentiels)
 
 
 ## Authentification
@@ -363,7 +363,6 @@ Chaque élément de la liste des fragments contient les propriétés `data`, `dm
 ```
 
 ## Référentiels
-(A venir)
 
 | Commande | Méthode | Route| Description|
 | ------------- | ------------- | ------------- | ------------- |
