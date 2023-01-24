@@ -7,6 +7,7 @@ Nous proposons également différents guides destinés aux utilisateurs et aux a
 Utilisateur
 - [Guide DMP OPIDoR V3](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDoRV3_Guide_Utilisateur.pdf)
 - [Guide Contributeurs](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDOR_Guide_Contributeurs.pdf)
+- [Gestion des Services Externes](https://github.com/OPIDoR/DMPOPIDoR/wiki/Gestion-des-Services-Externes)
 
 Administrateurs
 - [Interface Administrateur](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDOR_Admin.pdf)
