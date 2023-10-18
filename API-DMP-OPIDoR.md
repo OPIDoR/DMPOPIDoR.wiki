@@ -12,7 +12,7 @@
 ## Authentification
 l'API maDMP OPIDoR utilise le nouveau système d'authentification JSON Web Token, mis en place par DMPRoadmap.
 
-[Cliquez ici pour plus d'informations sur l'authentification API V1](https://github.com/DMPRoadmap/roadmap/wiki/API-Documentation-V1#authentication)
+[Cliquez ici pour plus d'informations sur l'authentification API V1](https://github.com/DMPRoadmap/roadmap/wiki/API-v1-Documentation#authentication)
 
 
 ## Templates JSON
