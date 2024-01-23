@@ -9,4 +9,5 @@
   * [Statut Reviewer](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDoR_Admin_Status_Reviewer.pdf)
   * [Structure](https://github.com/OPIDoR/DMPOPIDoR/blob/dmpopidor-master/public/files/DMPOPIDoR/DMPOPIDoR_Admin_Structure.pdf)
   * [Gestion des Droits](https://github.com/OPIDoR/DMPOPIDoR/wiki/Gestion-des-Droits)
+  * [Thèmes](https://github.com/OPIDoR/DMPOPIDoR/wiki/Themes)
 * [API DMP OPIDoR](https://github.com/OPIDoR/DMPOPIDoR/wiki/API-DMP-OPIDoR)
