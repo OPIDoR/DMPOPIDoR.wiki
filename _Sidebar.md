@@ -7,7 +7,7 @@
 * **Guides Administrateur**
   * [Guide Administrateur](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR/DMPOPIDOR_Admin.pdf)
   * [Statut Reviewer](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR_Admin_Status_Reviewer.pdf)
-  * [Structure](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR/DMPOPIDoR_Admin_Structure.pdf)
+  * [Structure](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR_Admin_Structure.pdf)
   * [Gestion des Droits](https://github.com/OPIDoR/DMPOPIDoR/wiki/Gestion-des-Droits)
   * [Thèmes](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR_Themes.pdf)
 * [API DMP OPIDoR](https://github.com/OPIDoR/DMPOPIDoR/wiki/API-DMP-OPIDoR)
