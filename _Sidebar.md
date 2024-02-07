@@ -5,7 +5,7 @@
   * [Guide Contributeurs](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDOR_Guide_Contributeurs.pdf)
   * [Gestion des Services Externes](https://github.com/OPIDoR/DMPOPIDoR/wiki/Gestion-des-Services-Externes)
 * **Guides Administrateur**
-  * [Guide Administrateur](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR/DMPOPIDOR_Admin.pdf)
+  * [Guide Administrateur](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDOR_Admin.pdf)
   * [Statut Reviewer](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR_Admin_Status_Reviewer.pdf)
   * [Structure](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR_Admin_Structure.pdf)
   * [Gestion des Droits](https://github.com/OPIDoR/DMPOPIDoR/wiki/Gestion-des-Droits)
