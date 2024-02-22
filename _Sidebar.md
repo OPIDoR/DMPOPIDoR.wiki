@@ -9,5 +9,7 @@
   * [Statut Reviewer](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR_Admin_Status_Reviewer.pdf)
   * [Structure](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR_Admin_Structure.pdf)
   * [Gestion des Droits](https://github.com/OPIDoR/DMPOPIDoR/wiki/Gestion-des-Droits)
-  * [Thèmes](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR_Themes.pdf)
+* **Thèmes**
+  * [Liste des thèmes](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDoR_Themes.pdf)
+  * [Nouvelle répartition des thèmes par modèle](https://github.com/OPIDoR/DMPOPIDoR_Docs/blob/main/Guides/DMPOPIDOR_Nouvelle_Repartition_themes_modeles.pdf)
 * [API DMP OPIDoR](https://github.com/OPIDoR/DMPOPIDoR/wiki/API-DMP-OPIDoR)
